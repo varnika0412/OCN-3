@@ -35,14 +35,19 @@ The system is *instrumented* with:
    - The index is displayed in the upper right corner of the layout.  
    - Use the forward/reverse buttons in the lower left to step through iterations.  
    - Note changes in received power and BER display (eye diagram, Q factor, BER) with fiber length.
+  
+## TABULATION 
+<img width="1600" height="1344" alt="image" src="https://github.com/user-attachments/assets/65ab90e3-cb64-4b00-9139-65fec54022c9" />
+
+
 ---
-## Tabulation
-<img width="985" height="1599" alt="image" src="https://github.com/user-attachments/assets/9d1cf2fe-791e-4426-9c0e-4469c9b6dfcc" />
+## Observation
+<img width="1917" height="1027" alt="Screenshot 2026-10-15 134136" src="https://github.com/user-attachments/assets/5bacf02d-825a-4488-a9fd-b8d07b25059f" />
 
-```
-## Result
+<img width="883" height="717" alt="Screenshot 2026-10-15 134152" src="https://github.com/user-attachments/assets/105e3702-29b6-4d9d-b59c-8528d08c0437" />
 
+---
+## RESULT:
 Thus Optiperformer software was installed and Link performance is evaluated.
----
 
 
